@@ -1,0 +1,46 @@
+{
+  "agents": [
+    {
+      "agent_id": "69a18a8171517abcd697bd8f",
+      "name": "Data Insights Agent",
+      "description": "Analyzes uploaded datasets to identify trends, correlations, outliers, and statistical summaries. Provides actionable recommendations based on patterns found in the data.",
+      "agent_type": "json",
+      "model": "gpt-4.1",
+      "provider_id": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "file_output": false,
+      "image_output_config": null,
+      "voice_config": null,
+      "response_schema_file": "response_schemas/data_insights_agent_response.json"
+    },
+    {
+      "agent_id": "69a18a81c9b0fb4e32c2e73c",
+      "name": "Report Generator Agent",
+      "description": "Takes analysis results and generates a structured, professional summary report with key findings, visualizations descriptions, and recommendations for stakeholder distribution.",
+      "agent_type": "json",
+      "model": "gpt-4.1",
+      "provider_id": "openai",
+      "temperature": 0.4,
+      "top_p": 1,
+      "file_output": true,
+      "image_output_config": null,
+      "voice_config": null,
+      "response_schema_file": "response_schemas/report_generator_agent_response.json"
+    },
+    {
+      "agent_id": "69a18a812e6ac63de3876693",
+      "name": "Anomaly Monitor Agent",
+      "description": "Evaluates dataset against user-defined thresholds and conditions, flags anomalies, and surfaces prioritized alerts with severity levels and suggested actions.",
+      "agent_type": "json",
+      "model": "gpt-4.1",
+      "provider_id": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "file_output": false,
+      "image_output_config": null,
+      "voice_config": null,
+      "response_schema_file": "response_schemas/anomaly_monitor_agent_response.json"
+    }
+  ]
+}

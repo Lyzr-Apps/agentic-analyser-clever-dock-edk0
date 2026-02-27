@@ -1,0 +1,52 @@
+{
+  "agent_name": "Anomaly Monitor Agent",
+  "agent_id": "69a18a812e6ac63de3876693",
+  "description": "Evaluates dataset against user-defined thresholds and conditions, flags anomalies, and surfaces prioritized alerts with severity levels and suggested actions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "alerts": [
+        {
+          "metric": "string",
+          "condition": "string",
+          "threshold": "string",
+          "current_value": "string",
+          "severity": "string",
+          "description": "string",
+          "suggested_action": "string"
+        }
+      ],
+      "summary": {
+        "total_alerts": "number",
+        "critical_count": "number",
+        "warning_count": "number",
+        "info_count": "number"
+      },
+      "overall_status": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "alerts": [
+        {
+          "metric": "sample string",
+          "condition": "sample string",
+          "threshold": "sample string",
+          "current_value": "sample string",
+          "severity": "sample string",
+          "description": "sample string",
+          "suggested_action": "sample string"
+        }
+      ],
+      "summary": {
+        "total_alerts": 0,
+        "critical_count": 0,
+        "warning_count": 0,
+        "info_count": 0
+      },
+      "overall_status": "Overall system status: healthy, warning, or critical"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "agent_name": "Report Generator Agent",
+  "agent_id": "69a18a81c9b0fb4e32c2e73c",
+  "description": "Takes analysis results and generates a structured, professional summary report with key findings, visualizations descriptions, and recommendations for stakeholder distribution.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "report_title": "string",
+      "executive_summary": "string",
+      "key_findings": [
+        {
+          "finding": "string",
+          "details": "string",
+          "impact": "string"
+        }
+      ],
+      "trend_analysis": "string",
+      "recommendations": [
+        {
+          "recommendation": "string",
+          "rationale": "string",
+          "priority": "string"
+        }
+      ],
+      "conclusion": "string",
+      "has_module_outputs": "boolean"
+    }
+  },
+  "example_response": {
+    "result": {
+      "report_title": "Title of the analytics report",
+      "executive_summary": "High-level summary of key takeaways",
+      "key_findings": [
+        {
+          "finding": "sample string",
+          "details": "sample string",
+          "impact": "sample string"
+        }
+      ],
+      "trend_analysis": "Narrative analysis of identified trends",
+      "recommendations": [
+        {
+          "recommendation": "sample string",
+          "rationale": "sample string",
+          "priority": "sample string"
+        }
+      ],
+      "conclusion": "Concluding remarks with next steps",
+      "has_module_outputs": false
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

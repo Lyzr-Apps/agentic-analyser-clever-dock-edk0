@@ -1,0 +1,92 @@
+{
+  "agent_name": "Data Insights Agent",
+  "agent_id": "69a18a8171517abcd697bd8f",
+  "description": "Analyzes uploaded datasets to identify trends, correlations, outliers, and statistical summaries. Provides actionable recommendations based on patterns found in the data.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "statistical_summary": {
+        "mean": {},
+        "median": {},
+        "std_dev": {},
+        "record_count": "number",
+        "column_count": "number"
+      },
+      "trends": [
+        {
+          "trend": "string",
+          "direction": "string",
+          "percentage": "string",
+          "description": "string"
+        }
+      ],
+      "correlations": [
+        {
+          "variables": "string",
+          "strength": "string",
+          "description": "string"
+        }
+      ],
+      "outliers": [
+        {
+          "data_point": "string",
+          "column": "string",
+          "reason": "string",
+          "severity": "string"
+        }
+      ],
+      "recommendations": [
+        {
+          "title": "string",
+          "description": "string",
+          "priority": "string",
+          "rationale": "string"
+        }
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "statistical_summary": {
+        "mean": {},
+        "median": {},
+        "std_dev": {},
+        "record_count": 0,
+        "column_count": 0
+      },
+      "trends": [
+        {
+          "trend": "sample string",
+          "direction": "sample string",
+          "percentage": "sample string",
+          "description": "sample string"
+        }
+      ],
+      "correlations": [
+        {
+          "variables": "sample string",
+          "strength": "sample string",
+          "description": "sample string"
+        }
+      ],
+      "outliers": [
+        {
+          "data_point": "sample string",
+          "column": "sample string",
+          "reason": "sample string",
+          "severity": "sample string"
+        }
+      ],
+      "recommendations": [
+        {
+          "title": "sample string",
+          "description": "sample string",
+          "priority": "sample string",
+          "rationale": "sample string"
+        }
+      ]
+    }
+  }
+}

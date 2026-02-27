@@ -1,0 +1,52 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "data_insights_agent",
+      "type": "Agent",
+      "label": "Data Insights Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "report_generator_agent",
+      "type": "Agent",
+      "label": "Report Generator Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "anomaly_monitor_agent",
+      "type": "Agent",
+      "label": "Anomaly Monitor Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "data_insights_agent"
+    },
+    {
+      "source": "data_insights_agent",
+      "target": "report_generator_agent"
+    },
+    {
+      "source": "report_generator_agent",
+      "target": "anomaly_monitor_agent"
+    },
+    {
+      "source": "anomaly_monitor_agent",
+      "target": "output_node"
+    }
+  ]
+}
